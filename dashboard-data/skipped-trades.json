@@ -1,0 +1,264 @@
+[
+  {
+    "id": "1161",
+    "date": "2026-12-04",
+    "politician": "Timothy P",
+    "ticker": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC Company: Primary Care Parent II, LLC (Louisville, KY) Description: Joint Venture Healthcare Provider",
+    "assetName": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC Company: Primary Care Parent II, LLC (Louisville, KY) Description: Joint Venture Healthcare Provider",
+    "owner": "Self",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1160",
+    "date": "2026-12-04",
+    "politician": "Timothy P",
+    "ticker": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical Company: Select Medical (Mechanicsburg, PA) Description: Healthcare Facilities",
+    "assetName": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical Company: Select Medical (Mechanicsburg, PA) Description: Healthcare Facilities",
+    "owner": "Self",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1159",
+    "date": "2026-12-04",
+    "politician": "Thomas Suozzi",
+    "ticker": "US Treasury Bill",
+    "assetName": "US Treasury Bill",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1158",
+    "date": "2026-12-04",
+    "politician": "Max Miller",
+    "ticker": "AIX Ventures Fund II, LP (GLAS Funds, LP)",
+    "assetName": "AIX Ventures Fund II, LP (GLAS Funds, LP)",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1157",
+    "date": "2026-12-04",
+    "politician": "Sam T. Liccardo",
+    "ticker": "Federal Home Loan Bank bonds",
+    "assetName": "Federal Home Loan Bank bonds",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1156",
+    "date": "2026-12-04",
+    "politician": "Harriet Hageman",
+    "ticker": "UNP",
+    "assetName": "D: Independent professionally managed account. SPUnion Pacific Corporation Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1155",
+    "date": "2026-12-04",
+    "politician": "Harriet Hageman",
+    "ticker": "TGT",
+    "assetName": "D: Independent professionally managed account. SPTarget Corporation Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1152",
+    "date": "2026-12-04",
+    "politician": "Harriet Hageman",
+    "ticker": "MRVL",
+    "assetName": "D: Independent professionally managed account. SPMarvell Technology, Inc. - Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1151",
+    "date": "2026-12-04",
+    "politician": "Harriet Hageman",
+    "ticker": "LYB",
+    "assetName": "D: Independent professionally managed account. SPLyondellBasell Industries NV Ordinary Shares Class A",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1149",
+    "date": "2026-12-04",
+    "politician": "Harriet Hageman",
+    "ticker": "CVS",
+    "assetName": "D: Independent professionally managed account. SPCVS Health Corporation Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1148",
+    "date": "2026-12-04",
+    "politician": "Harriet Hageman",
+    "ticker": "CVS",
+    "assetName": "D: Independent professionally managed account. SPCVS Health Corporation Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1147",
+    "date": "2026-12-04",
+    "politician": "Harriet Hageman",
+    "ticker": "CSCO",
+    "assetName": "Cisco Systems, Inc. - Common Stock",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1146",
+    "date": "2026-12-04",
+    "politician": "Sheri Biggs",
+    "ticker": "L: US D: Dividend reinvestment. Held in a professionally managed account. Business Development Company. SPSL Partners VII (ICapital) Fund",
+    "assetName": "L: US D: Dividend reinvestment. Held in a professionally managed account. Business Development Company. SPSL Partners VII (ICapital) Fund",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1145",
+    "date": "2026-12-04",
+    "politician": "Sheri Biggs",
+    "ticker": "L: US D: Professionally managed account. SPMorgan Stanley Finance [CS]S10/23/202611/13/2026Spouse/DC Over $1,000,000 D: Structured investment product based on SX5E, NKY, UKX, SMI, AS51 indices. Professionally managed account. SPMorgan Stanley Finance [CS]P10/26/202611/13/2026Spouse/DC Over $1,000,000 D: Structured Product based on MDY. SPOAKTREE STRATEGIC CREDIT FUND CLASS S",
+    "assetName": "L: US D: Professionally managed account. SPMorgan Stanley Finance [CS]S10/23/202611/13/2026Spouse/DC Over $1,000,000 D: Structured investment product based on SX5E, NKY, UKX, SMI, AS51 indices. Professionally managed account. SPMorgan Stanley Finance [CS]P10/26/202611/13/2026Spouse/DC Over $1,000,000 D: Structured Product based on MDY. SPOAKTREE STRATEGIC CREDIT FUND CLASS S",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1144",
+    "date": "2026-12-04",
+    "politician": "Sheri Biggs",
+    "ticker": "D: Structured investment product based on SX5E, NKY, UKX, SMI, AS51 indices. Professionally managed account JTKKR Real Estate Select Trust Class U",
+    "assetName": "D: Structured investment product based on SX5E, NKY, UKX, SMI, AS51 indices. Professionally managed account JTKKR Real Estate Select Trust Class U",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1143",
+    "date": "2026-12-04",
+    "politician": "Sheri Biggs",
+    "ticker": "L: US D: Dividend reinvestment. Held in a professionally managed account. Business development company. SPBARCLAYS BANK PLC [CS]P10/26/202611/13/2026Spouse/DC Over $1,000,000 D: Structured investment based on SPX. SPJP Morgan Chase Finance",
+    "assetName": "L: US D: Dividend reinvestment. Held in a professionally managed account. Business development company. SPBARCLAYS BANK PLC [CS]P10/26/202611/13/2026Spouse/DC Over $1,000,000 D: Structured investment based on SPX. SPJP Morgan Chase Finance",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1142",
+    "date": "2026-12-04",
+    "politician": "Sheri Biggs",
+    "ticker": "Apollo Debt Solutions BDC Class S",
+    "assetName": "Apollo Debt Solutions BDC Class S",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1140",
+    "date": "2026-12-03",
+    "politician": "Dave McCormick",
+    "ticker": "ALVIN TEX INDPT SCH DIST GO Rate/Coupon: 5% Matures: 2035-02-15",
+    "assetName": "ALVIN TEX INDPT SCH DIST GO Rate/Coupon: 5% Matures: 2035-02-15",
+    "owner": "Spouse",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1139",
+    "date": "2026-12-03",
+    "politician": "Dave McCormick",
+    "ticker": "CORPUS CHRISTI TEX UTIL SYS REV Rate/Coupon: 5% Matures: 2029-07-15",
+    "assetName": "CORPUS CHRISTI TEX UTIL SYS REV Rate/Coupon: 5% Matures: 2029-07-15",
+    "owner": "Spouse",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1138",
+    "date": "2026-12-03",
+    "politician": "Dave McCormick",
+    "ticker": "NORTHAMPTON CNTY PA GEN PURP A REV Rate/Coupon: 5% Matures: 2034-11-15",
+    "assetName": "NORTHAMPTON CNTY PA GEN PURP A REV Rate/Coupon: 5% Matures: 2034-11-15",
+    "owner": "Spouse",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1137",
+    "date": "2026-12-03",
+    "politician": "Dave McCormick",
+    "ticker": "SPRINGFIELD TWP SCH DIST PA GO Rate/Coupon: 5% Matures: 2030-11-15",
+    "assetName": "SPRINGFIELD TWP SCH DIST PA GO Rate/Coupon: 5% Matures: 2030-11-15",
+    "owner": "Spouse",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1136",
+    "date": "2026-12-03",
+    "politician": "Dave McCormick",
+    "ticker": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "assetName": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1135",
+    "date": "2026-12-03",
+    "politician": "Dave McCormick",
+    "ticker": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "assetName": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1134",
+    "date": "2026-12-03",
+    "politician": "Dave McCormick",
+    "ticker": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "assetName": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1133",
+    "date": "2026-12-03",
+    "politician": "Dave McCormick",
+    "ticker": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "assetName": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  }
+]
