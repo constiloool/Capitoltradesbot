@@ -1,0 +1,267 @@
+[
+  {
+    "id": "1217",
+    "date": "2026-12-11",
+    "politician": "David J. Taylor",
+    "ticker": "T",
+    "assetName": "AT&T Inc.",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1216",
+    "date": "2026-12-11",
+    "politician": "Jake Auchincloss",
+    "ticker": "STT",
+    "assetName": "State Street Corporation Common Stock",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1214",
+    "date": "2026-12-10",
+    "politician": "Rick Scott",
+    "ticker": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "assetName": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1213",
+    "date": "2026-12-10",
+    "politician": "Rick Scott",
+    "ticker": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "assetName": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "owner": "Self",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1212",
+    "date": "2026-12-10",
+    "politician": "Rick Scott",
+    "ticker": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "assetName": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1211",
+    "date": "2026-12-10",
+    "politician": "Rick Scott",
+    "ticker": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "assetName": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "owner": "Self",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1210",
+    "date": "2026-12-10",
+    "politician": "Rick Scott",
+    "ticker": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "assetName": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "owner": "Self",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1209",
+    "date": "2026-12-10",
+    "politician": "Rick Scott",
+    "ticker": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "assetName": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "owner": "Self",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1208",
+    "date": "2026-12-10",
+    "politician": "Rick Scott",
+    "ticker": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "assetName": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "owner": "Spouse",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1207",
+    "date": "2026-12-10",
+    "politician": "Rick",
+    "ticker": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "assetName": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1206",
+    "date": "2026-12-10",
+    "politician": "Rick",
+    "ticker": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "assetName": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "owner": "Self",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1205",
+    "date": "2026-12-10",
+    "politician": "Rick",
+    "ticker": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "assetName": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1204",
+    "date": "2026-12-10",
+    "politician": "Rick",
+    "ticker": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "assetName": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+    "owner": "Self",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1203",
+    "date": "2026-12-10",
+    "politician": "Rick",
+    "ticker": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "assetName": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+    "owner": "Self",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1202",
+    "date": "2026-12-10",
+    "politician": "Rick",
+    "ticker": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "assetName": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+    "owner": "Self",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1201",
+    "date": "2026-12-10",
+    "politician": "Rick",
+    "ticker": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "assetName": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+    "owner": "Spouse",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1200",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "GWW",
+    "assetName": "W.W. Grainger, Inc. Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1199",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "PFE",
+    "assetName": "Pfizer, Inc. Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1196",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "MSFT",
+    "assetName": "Microsoft Corporation - Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1194",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "META",
+    "assetName": "Meta Platforms, Inc. - Class A Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1192",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "GEHC",
+    "assetName": "GE HealthCare Technologies Inc. - Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1191",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "GLW",
+    "assetName": "Corning Incorporated Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1189",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "AAPL",
+    "assetName": "Apple Inc. - Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1188",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "AMZN",
+    "assetName": "Amazon.com, Inc. - Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1187",
+    "date": "2026-12-09",
+    "politician": "Maria Elvira Salazar",
+    "ticker": "MMM",
+    "assetName": "3M Company Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  }
+]
