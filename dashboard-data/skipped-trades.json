@@ -1,0 +1,265 @@
+[
+  {
+    "id": "1355",
+    "date": "2026-12-18",
+    "politician": "Thomas H. Kean Jr",
+    "ticker": "TLN",
+    "assetName": "Talen Energy Corporation",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1354",
+    "date": "2026-12-18",
+    "politician": "Thomas H. Kean Jr",
+    "ticker": "SYK",
+    "assetName": "Stryker Corporation Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1353",
+    "date": "2026-12-18",
+    "politician": "Thomas H. Kean Jr",
+    "ticker": "NVT",
+    "assetName": "nVent Electric plc Ordinary Shares",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1352",
+    "date": "2026-12-18",
+    "politician": "Thomas H. Kean Jr",
+    "ticker": "MTZ",
+    "assetName": "MasTec, Inc. Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1351",
+    "date": "2026-12-18",
+    "politician": "Thomas H. Kean Jr",
+    "ticker": "FIS",
+    "assetName": "Fidelity National Information Services, Inc. Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1350",
+    "date": "2026-12-18",
+    "politician": "Thomas H. Kean Jr",
+    "ticker": "ESAB",
+    "assetName": "ESAB Corporation Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1349",
+    "date": "2026-12-18",
+    "politician": "Thomas H. Kean Jr",
+    "ticker": "AKAM",
+    "assetName": "Akamai Technologies, Inc. - Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because price increased more than 10% since trade date",
+    "status": "Skipped"
+  },
+  {
+    "id": "1348",
+    "date": "2026-12-18",
+    "politician": "Steve Cohen",
+    "ticker": "US Tres Bill Int 0.000% mat 11/26/2027 dtd 11/27/2026",
+    "assetName": "US Tres Bill Int 0.000% mat 11/26/2027 dtd 11/27/2026",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1346",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "U.S. Treasury Bill",
+    "assetName": "U.S. Treasury Bill",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1345",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "U.S. Treasury Bill",
+    "assetName": "U.S. Treasury Bill",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1344",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "Los Angeles CNTY EXCISE",
+    "assetName": "Los Angeles CNTY EXCISE",
+    "owner": "Spouse",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1343",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "Santa Rosa CA Wtr Util",
+    "assetName": "Santa Rosa CA Wtr Util",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1342",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "Fairfield-Suisun CA SCH",
+    "assetName": "Fairfield-Suisun CA SCH",
+    "owner": "Spouse",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1341",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "U.S. Treasury Bill",
+    "assetName": "U.S. Treasury Bill",
+    "owner": "Spouse",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1340",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "U.S. Treasury Bill",
+    "assetName": "U.S. Treasury Bill",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1339",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "U.S. Treasury Bill",
+    "assetName": "U.S. Treasury Bill",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "1338",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "U.S. Treasury Bill",
+    "assetName": "U.S. Treasury Bill",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1337",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "Santa Rosa CA Wtr Util",
+    "assetName": "Santa Rosa CA Wtr Util",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because ticker is missing",
+    "status": "Skipped"
+  },
+  {
+    "id": "1336",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "Los Angeles CNTY EXCISE",
+    "assetName": "Los Angeles CNTY EXCISE",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1335",
+    "date": "2026-12-17",
+    "politician": "Scott H. Peters",
+    "ticker": "Fairfield-Suisun CA SCH",
+    "assetName": "Fairfield-Suisun CA SCH",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1334",
+    "date": "2026-12-17",
+    "politician": "Mark Messmer",
+    "ticker": "SVBT",
+    "assetName": "SVB&T CORP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1333",
+    "date": "2026-12-17",
+    "politician": "Grace Meng",
+    "ticker": "LHX",
+    "assetName": "L3Harris Technologies, Inc. Common Stock",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1330",
+    "date": "2026-12-16",
+    "politician": "William R. Timmons IV",
+    "ticker": "SPCX",
+    "assetName": "Space Exploration Technologies Corp. - Class A Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1329",
+    "date": "2026-12-16",
+    "politician": "Josh Gottheimer",
+    "ticker": "UTZ",
+    "assetName": "D: SEC ID: 49587 JTUtz Brands Inc Class A Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "1328",
+    "date": "2026-12-16",
+    "politician": "Josh Gottheimer",
+    "ticker": "MSFT",
+    "assetName": "D: Call options; Strike price $335; Expires 12/18/2026 C: Ref: 315RC432 JTMicrosoft Corporation - Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  }
+]

@@ -1,0 +1,874 @@
+{
+  "botStatus": "Running",
+  "lastScan": "2026-12-18T22:53:31.665Z",
+  "dataSource": "Official disclosure filings",
+  "broker": "Alpaca Paper Trading",
+  "safeMode": false,
+  "cron": "Active",
+  "lastError": "None",
+  "brokerDataAvailable": true,
+  "marketOpen": false,
+  "equity": 97026.28,
+  "portfolioValue": 97026.28,
+  "buyingPower": 319863.46,
+  "cash": 42307.06,
+  "openPositions": 95,
+  "copiedTrades": 69,
+  "positions": [
+    {
+      "ticker": "AAPL",
+      "quantity": 2.997679251,
+      "marketValue": 1012.915819,
+      "currentPrice": 337.9,
+      "averageEntryPrice": 327.156416,
+      "unrealizedProfitLoss": 32.205819,
+      "unrealizedProfitLossPct": 0.03284
+    },
+    {
+      "ticker": "ABT",
+      "quantity": 0.018839073,
+      "marketValue": 1.986392,
+      "currentPrice": 105.44,
+      "averageEntryPrice": 93.354498,
+      "unrealizedProfitLoss": 0.22768,
+      "unrealizedProfitLossPct": 0.12946
+    },
+    {
+      "ticker": "ACN",
+      "quantity": 2.17029745,
+      "marketValue": 484.139972,
+      "currentPrice": 223.0754,
+      "averageEntryPrice": 217.005729,
+      "unrealizedProfitLoss": 13.172992,
+      "unrealizedProfitLossPct": 0.02797
+    },
+    {
+      "ticker": "ADP",
+      "quantity": 0.001365261,
+      "marketValue": 0.424869,
+      "currentPrice": 311.2,
+      "averageEntryPrice": 239.62,
+      "unrealizedProfitLoss": 0.097725,
+      "unrealizedProfitLossPct": 0.29872
+    },
+    {
+      "ticker": "AGX",
+      "quantity": 1.355689317,
+      "marketValue": 483.981086,
+      "currentPrice": 357,
+      "averageEntryPrice": 738.296,
+      "unrealizedProfitLoss": -516.918914,
+      "unrealizedProfitLossPct": -0.51645
+    },
+    {
+      "ticker": "AMD",
+      "quantity": 1.079936498,
+      "marketValue": 554.525793,
+      "currentPrice": 513.48,
+      "averageEntryPrice": 435.896,
+      "unrealizedProfitLoss": 83.785793,
+      "unrealizedProfitLossPct": 0.17799
+    },
+    {
+      "ticker": "AMZN",
+      "quantity": 1.860870907,
+      "marketValue": 493.744319,
+      "currentPrice": 265.3297,
+      "averageEntryPrice": 259.04,
+      "unrealizedProfitLoss": 11.704319,
+      "unrealizedProfitLossPct": 0.02428
+    },
+    {
+      "ticker": "APH",
+      "quantity": 1.140011419,
+      "marketValue": 88.907325,
+      "currentPrice": 77.9881,
+      "averageEntryPrice": 157.63,
+      "unrealizedProfitLoss": -90.792675,
+      "unrealizedProfitLossPct": -0.50525
+    },
+    {
+      "ticker": "AVGO",
+      "quantity": 1.536872309,
+      "marketValue": 599.180407,
+      "currentPrice": 389.87,
+      "averageEntryPrice": 313.65,
+      "unrealizedProfitLoss": 117.140407,
+      "unrealizedProfitLossPct": 0.24301
+    },
+    {
+      "ticker": "AZTA",
+      "quantity": 9.937513194,
+      "marketValue": 500.55254,
+      "currentPrice": 50.37,
+      "averageEntryPrice": 47.37,
+      "unrealizedProfitLoss": 29.81254,
+      "unrealizedProfitLossPct": 0.06333
+    },
+    {
+      "ticker": "BBIO",
+      "quantity": 6.225167234,
+      "marketValue": 571.30165,
+      "currentPrice": 91.7729,
+      "averageEntryPrice": 79.23,
+      "unrealizedProfitLoss": 78.08165,
+      "unrealizedProfitLossPct": 0.15831
+    },
+    {
+      "ticker": "BEP",
+      "quantity": 14.033187772,
+      "marketValue": 510.387039,
+      "currentPrice": 36.37,
+      "averageEntryPrice": 34.35,
+      "unrealizedProfitLoss": 28.347039,
+      "unrealizedProfitLossPct": 0.05881
+    },
+    {
+      "ticker": "BNS",
+      "quantity": 6.07249742,
+      "marketValue": 478.269897,
+      "currentPrice": 78.76,
+      "averageEntryPrice": 77.52,
+      "unrealizedProfitLoss": 7.529897,
+      "unrealizedProfitLossPct": 0.016
+    },
+    {
+      "ticker": "BOOT",
+      "quantity": 6.659425489,
+      "marketValue": 947.170087,
+      "currentPrice": 142.23,
+      "averageEntryPrice": 145.836905,
+      "unrealizedProfitLoss": -24.019915,
+      "unrealizedProfitLossPct": -0.02473
+    },
+    {
+      "ticker": "BRK.B",
+      "quantity": 2.022437042,
+      "marketValue": 1164.215883,
+      "currentPrice": 575.65,
+      "averageEntryPrice": 496.920289,
+      "unrealizedProfitLoss": 159.225884,
+      "unrealizedProfitLossPct": 0.15844
+    },
+    {
+      "ticker": "BSX",
+      "quantity": 0.012301849,
+      "marketValue": 0.554321,
+      "currentPrice": 45.06,
+      "averageEntryPrice": 44.8,
+      "unrealizedProfitLoss": 0.003198,
+      "unrealizedProfitLossPct": 0.0058
+    },
+    {
+      "ticker": "BWXT",
+      "quantity": 5.778783511,
+      "marketValue": 784.989952,
+      "currentPrice": 135.84,
+      "averageEntryPrice": 173.45,
+      "unrealizedProfitLoss": -217.340048,
+      "unrealizedProfitLossPct": -0.21683
+    },
+    {
+      "ticker": "CDRE",
+      "quantity": 16.402818747,
+      "marketValue": 522.265749,
+      "currentPrice": 31.84,
+      "averageEntryPrice": 30.51,
+      "unrealizedProfitLoss": 21.815749,
+      "unrealizedProfitLossPct": 0.04359
+    },
+    {
+      "ticker": "CECO",
+      "quantity": 5.890259663,
+      "marketValue": 388.757138,
+      "currentPrice": 66,
+      "averageEntryPrice": 84.962299,
+      "unrealizedProfitLoss": -111.692865,
+      "unrealizedProfitLossPct": -0.22318
+    },
+    {
+      "ticker": "CHRW",
+      "quantity": 1.749655775,
+      "marketValue": 250.438729,
+      "currentPrice": 143.136,
+      "averageEntryPrice": 151.064,
+      "unrealizedProfitLoss": -13.871271,
+      "unrealizedProfitLossPct": -0.05248
+    },
+    {
+      "ticker": "CMCSA",
+      "quantity": 18.818810645,
+      "marketValue": 498.216721,
+      "currentPrice": 26.4744,
+      "averageEntryPrice": 25.11357,
+      "unrealizedProfitLoss": 25.609203,
+      "unrealizedProfitLossPct": 0.05419
+    },
+    {
+      "ticker": "CMS",
+      "quantity": 7.044993572,
+      "marketValue": 485.512777,
+      "currentPrice": 68.916,
+      "averageEntryPrice": 70.01,
+      "unrealizedProfitLoss": -7.707223,
+      "unrealizedProfitLossPct": -0.01563
+    },
+    {
+      "ticker": "COHR",
+      "quantity": 2.972492631,
+      "marketValue": 870.940341,
+      "currentPrice": 293,
+      "averageEntryPrice": 335.91,
+      "unrealizedProfitLoss": -127.549659,
+      "unrealizedProfitLossPct": -0.12774
+    },
+    {
+      "ticker": "COIN",
+      "quantity": 5.508131508,
+      "marketValue": 518.425338,
+      "currentPrice": 94.12,
+      "averageEntryPrice": 85.462738,
+      "unrealizedProfitLoss": 47.685338,
+      "unrealizedProfitLossPct": 0.1013
+    },
+    {
+      "ticker": "COMP",
+      "quantity": 45.970703125,
+      "marketValue": 472.119121,
+      "currentPrice": 10.27,
+      "averageEntryPrice": 10.24,
+      "unrealizedProfitLoss": 1.379121,
+      "unrealizedProfitLossPct": 0.00293
+    },
+    {
+      "ticker": "CRWD",
+      "quantity": 2.038718059,
+      "marketValue": 521.911823,
+      "currentPrice": 256,
+      "averageEntryPrice": 230.9,
+      "unrealizedProfitLoss": 51.171823,
+      "unrealizedProfitLossPct": 0.10871
+    },
+    {
+      "ticker": "CVX",
+      "quantity": 2.967428062,
+      "marketValue": 595.889229,
+      "currentPrice": 200.81,
+      "averageEntryPrice": 168.55,
+      "unrealizedProfitLoss": 95.729229,
+      "unrealizedProfitLossPct": 0.1914
+    },
+    {
+      "ticker": "CYTK",
+      "quantity": 15.450825932,
+      "marketValue": 778.41261,
+      "currentPrice": 50.38,
+      "averageEntryPrice": 62.856834,
+      "unrealizedProfitLoss": -192.777391,
+      "unrealizedProfitLossPct": -0.1985
+    },
+    {
+      "ticker": "DB",
+      "quantity": 15.680879413,
+      "marketValue": 488.92982,
+      "currentPrice": 31.18,
+      "averageEntryPrice": 30.02,
+      "unrealizedProfitLoss": 18.18982,
+      "unrealizedProfitLossPct": 0.03864
+    },
+    {
+      "ticker": "DDOG",
+      "quantity": 2.856455681,
+      "marketValue": 581.317296,
+      "currentPrice": 203.51,
+      "averageEntryPrice": 170.47,
+      "unrealizedProfitLoss": 94.377296,
+      "unrealizedProfitLossPct": 0.19382
+    },
+    {
+      "ticker": "DSGX",
+      "quantity": 6.926120641,
+      "marketValue": 614.693207,
+      "currentPrice": 88.75,
+      "averageEntryPrice": 72.255455,
+      "unrealizedProfitLoss": 114.243209,
+      "unrealizedProfitLossPct": 0.22828
+    },
+    {
+      "ticker": "EIX",
+      "quantity": 8.159139784,
+      "marketValue": 519.769025,
+      "currentPrice": 63.7039,
+      "averageEntryPrice": 60.45,
+      "unrealizedProfitLoss": 26.549025,
+      "unrealizedProfitLossPct": 0.05383
+    },
+    {
+      "ticker": "ELF",
+      "quantity": 4.282130241,
+      "marketValue": 477.329058,
+      "currentPrice": 111.47,
+      "averageEntryPrice": 110.41,
+      "unrealizedProfitLoss": 4.539058,
+      "unrealizedProfitLossPct": 0.0096
+    },
+    {
+      "ticker": "ENTG",
+      "quantity": 0.01533964,
+      "marketValue": 2.46416,
+      "currentPrice": 160.64,
+      "averageEntryPrice": 132.37,
+      "unrealizedProfitLoss": 0.433652,
+      "unrealizedProfitLossPct": 0.21357
+    },
+    {
+      "ticker": "ES",
+      "quantity": 6.72784725,
+      "marketValue": 469.644105,
+      "currentPrice": 69.806,
+      "averageEntryPrice": 74.37,
+      "unrealizedProfitLoss": -30.705895,
+      "unrealizedProfitLossPct": -0.06137
+    },
+    {
+      "ticker": "FDS",
+      "quantity": 1.598318631,
+      "marketValue": 485.067328,
+      "currentPrice": 303.486,
+      "averageEntryPrice": 294.522,
+      "unrealizedProfitLoss": 14.327328,
+      "unrealizedProfitLossPct": 0.03044
+    },
+    {
+      "ticker": "FIS",
+      "quantity": 0.020948995,
+      "marketValue": 0.506966,
+      "currentPrice": 24.2,
+      "averageEntryPrice": 29.77,
+      "unrealizedProfitLoss": -0.116686,
+      "unrealizedProfitLossPct": -0.1871
+    },
+    {
+      "ticker": "FMAO",
+      "quantity": 12.350944604,
+      "marketValue": 379.668037,
+      "currentPrice": 30.74,
+      "averageEntryPrice": 36.88,
+      "unrealizedProfitLoss": -75.8348,
+      "unrealizedProfitLossPct": -0.16649
+    },
+    {
+      "ticker": "FOXA",
+      "quantity": 7.319976254,
+      "marketValue": 500.803495,
+      "currentPrice": 68.416,
+      "averageEntryPrice": 67.38,
+      "unrealizedProfitLoss": 7.583495,
+      "unrealizedProfitLossPct": 0.01538
+    },
+    {
+      "ticker": "FSV",
+      "quantity": 0.031945372,
+      "marketValue": 4.839085,
+      "currentPrice": 151.48,
+      "averageEntryPrice": 144.38,
+      "unrealizedProfitLoss": 0.226812,
+      "unrealizedProfitLossPct": 0.04918
+    },
+    {
+      "ticker": "GIS",
+      "quantity": 15.361479155,
+      "marketValue": 460.812116,
+      "currentPrice": 29.9979,
+      "averageEntryPrice": 30.723137,
+      "unrealizedProfitLoss": -11.140713,
+      "unrealizedProfitLossPct": -0.02361
+    },
+    {
+      "ticker": "GOOG",
+      "quantity": 0.000044232,
+      "marketValue": 0.012356,
+      "currentPrice": 279.35,
+      "averageEntryPrice": 349.1,
+      "unrealizedProfitLoss": -0.003085,
+      "unrealizedProfitLossPct": -0.19979
+    },
+    {
+      "ticker": "GOOGL",
+      "quantity": 4.103077229,
+      "marketValue": 1162.44281,
+      "currentPrice": 283.31,
+      "averageEntryPrice": 292.098388,
+      "unrealizedProfitLoss": -36.059434,
+      "unrealizedProfitLossPct": -0.03009
+    },
+    {
+      "ticker": "GS",
+      "quantity": 1.780314657,
+      "marketValue": 1468.955427,
+      "currentPrice": 825.11,
+      "averageEntryPrice": 1034.114948,
+      "unrealizedProfitLoss": -372.094572,
+      "unrealizedProfitLossPct": -0.20211
+    },
+    {
+      "ticker": "HD",
+      "quantity": 1.451270879,
+      "marketValue": 482.968436,
+      "currentPrice": 332.79,
+      "averageEntryPrice": 345.194,
+      "unrealizedProfitLoss": -18.001564,
+      "unrealizedProfitLossPct": -0.03593
+    },
+    {
+      "ticker": "HLT",
+      "quantity": 1.478165185,
+      "marketValue": 519.575063,
+      "currentPrice": 351.5,
+      "averageEntryPrice": 324.436,
+      "unrealizedProfitLoss": 40.005063,
+      "unrealizedProfitLossPct": 0.08342
+    },
+    {
+      "ticker": "HQY",
+      "quantity": 5.240314136,
+      "marketValue": 522.197304,
+      "currentPrice": 99.65,
+      "averageEntryPrice": 95.5,
+      "unrealizedProfitLoss": 21.747304,
+      "unrealizedProfitLossPct": 0.04346
+    },
+    {
+      "ticker": "HUBB",
+      "quantity": 1.050145379,
+      "marketValue": 457.229097,
+      "currentPrice": 435.396,
+      "averageEntryPrice": 474.62,
+      "unrealizedProfitLoss": -41.190903,
+      "unrealizedProfitLossPct": -0.08264
+    },
+    {
+      "ticker": "HYBB",
+      "quantity": 10.782202447,
+      "marketValue": 481.699207,
+      "currentPrice": 44.6754,
+      "averageEntryPrice": 44.95,
+      "unrealizedProfitLoss": -2.960793,
+      "unrealizedProfitLossPct": -0.00611
+    },
+    {
+      "ticker": "IBP",
+      "quantity": 6.389750471,
+      "marketValue": 1349.451402,
+      "currentPrice": 211.19,
+      "averageEntryPrice": 233.943408,
+      "unrealizedProfitLoss": -145.388599,
+      "unrealizedProfitLossPct": -0.09726
+    },
+    {
+      "ticker": "ICE",
+      "quantity": 3.70863336,
+      "marketValue": 653.869148,
+      "currentPrice": 176.31,
+      "averageEntryPrice": 134.71,
+      "unrealizedProfitLoss": 154.279148,
+      "unrealizedProfitLossPct": 0.30881
+    },
+    {
+      "ticker": "INTC",
+      "quantity": 34.332213901,
+      "marketValue": 2011.867735,
+      "currentPrice": 58.6,
+      "averageEntryPrice": 87.835874,
+      "unrealizedProfitLoss": -1003.732279,
+      "unrealizedProfitLossPct": -0.33285
+    },
+    {
+      "ticker": "JPM",
+      "quantity": 1.573291794,
+      "marketValue": 479.256146,
+      "currentPrice": 304.62,
+      "averageEntryPrice": 303.008,
+      "unrealizedProfitLoss": 2.536146,
+      "unrealizedProfitLossPct": 0.00532
+    },
+    {
+      "ticker": "KLAC",
+      "quantity": 3.397372979,
+      "marketValue": 517.827589,
+      "currentPrice": 152.42,
+      "averageEntryPrice": 138.56,
+      "unrealizedProfitLoss": 47.087589,
+      "unrealizedProfitLossPct": 0.10003
+    },
+    {
+      "ticker": "KMB",
+      "quantity": 0.021809987,
+      "marketValue": 2.253253,
+      "currentPrice": 103.3129,
+      "averageEntryPrice": 109.58,
+      "unrealizedProfitLoss": -0.136685,
+      "unrealizedProfitLossPct": -0.05719
+    },
+    {
+      "ticker": "KMX",
+      "quantity": 9.550415905,
+      "marketValue": 575.890079,
+      "currentPrice": 60.3,
+      "averageEntryPrice": 49.29,
+      "unrealizedProfitLoss": 105.150079,
+      "unrealizedProfitLossPct": 0.22337
+    },
+    {
+      "ticker": "LHX",
+      "quantity": 0.000567781,
+      "marketValue": 0.149902,
+      "currentPrice": 264.0139,
+      "averageEntryPrice": 289.72,
+      "unrealizedProfitLoss": -0.014596,
+      "unrealizedProfitLossPct": -0.08873
+    },
+    {
+      "ticker": "LLY",
+      "quantity": 1.382392394,
+      "marketValue": 1821.739783,
+      "currentPrice": 1317.8167,
+      "averageEntryPrice": 1255.880752,
+      "unrealizedProfitLoss": 85.619784,
+      "unrealizedProfitLossPct": 0.04932
+    },
+    {
+      "ticker": "LNT",
+      "quantity": 6.672348484,
+      "marketValue": 462.567231,
+      "currentPrice": 69.326,
+      "averageEntryPrice": 73.92,
+      "unrealizedProfitLoss": -30.652769,
+      "unrealizedProfitLossPct": -0.06215
+    },
+    {
+      "ticker": "LPLA",
+      "quantity": 1.677650986,
+      "marketValue": 419.614065,
+      "currentPrice": 250.12,
+      "averageEntryPrice": 298.304,
+      "unrealizedProfitLoss": -80.835935,
+      "unrealizedProfitLossPct": -0.16153
+    },
+    {
+      "ticker": "MBB",
+      "quantity": 5.348857741,
+      "marketValue": 486.746054,
+      "currentPrice": 91,
+      "averageEntryPrice": 90.61,
+      "unrealizedProfitLoss": 2.086054,
+      "unrealizedProfitLossPct": 0.0043
+    },
+    {
+      "ticker": "MCHP",
+      "quantity": 5.717483156,
+      "marketValue": 370.953166,
+      "currentPrice": 64.8805,
+      "averageEntryPrice": 87.529773,
+      "unrealizedProfitLoss": -129.496837,
+      "unrealizedProfitLossPct": -0.25876
+    },
+    {
+      "ticker": "META",
+      "quantity": 0.733540087,
+      "marketValue": 522.784411,
+      "currentPrice": 712.6869,
+      "averageEntryPrice": 657.142,
+      "unrealizedProfitLoss": 40.744411,
+      "unrealizedProfitLossPct": 0.08452
+    },
+    {
+      "ticker": "MRVL",
+      "quantity": 3.177377892,
+      "marketValue": 554.134704,
+      "currentPrice": 174.4,
+      "averageEntryPrice": 151.71,
+      "unrealizedProfitLoss": 72.094704,
+      "unrealizedProfitLossPct": 0.14956
+    },
+    {
+      "ticker": "MSFT",
+      "quantity": 1.044872333,
+      "marketValue": 473.003256,
+      "currentPrice": 452.69,
+      "averageEntryPrice": 461.477178,
+      "unrealizedProfitLoss": -9.18148,
+      "unrealizedProfitLossPct": -0.01904
+    },
+    {
+      "ticker": "MSTR",
+      "quantity": 10.350568769,
+      "marketValue": 617.721944,
+      "currentPrice": 59.68,
+      "averageEntryPrice": 96.7,
+      "unrealizedProfitLoss": -383.178056,
+      "unrealizedProfitLossPct": -0.38283
+    },
+    {
+      "ticker": "MTN",
+      "quantity": 7.118776671,
+      "marketValue": 902.09138,
+      "currentPrice": 126.72,
+      "averageEntryPrice": 140.6,
+      "unrealizedProfitLoss": -98.80862,
+      "unrealizedProfitLossPct": -0.09872
+    },
+    {
+      "ticker": "MTZ",
+      "quantity": 0.001223161,
+      "marketValue": 0.226774,
+      "currentPrice": 185.4,
+      "averageEntryPrice": 230.214,
+      "unrealizedProfitLoss": -0.054815,
+      "unrealizedProfitLossPct": -0.19466
+    },
+    {
+      "ticker": "MU",
+      "quantity": 0.664071444,
+      "marketValue": 533.786935,
+      "currentPrice": 803.8095,
+      "averageEntryPrice": 725.900156,
+      "unrealizedProfitLoss": 51.73737,
+      "unrealizedProfitLossPct": 0.10733
+    },
+    {
+      "ticker": "NI",
+      "quantity": 0.010026292,
+      "marketValue": 0.427782,
+      "currentPrice": 42.666,
+      "averageEntryPrice": 46.72,
+      "unrealizedProfitLoss": -0.040646,
+      "unrealizedProfitLossPct": -0.08677
+    },
+    {
+      "ticker": "NVDA",
+      "quantity": 7.308494122,
+      "marketValue": 1032.982559,
+      "currentPrice": 141.34,
+      "averageEntryPrice": 131.912263,
+      "unrealizedProfitLoss": 68.90256,
+      "unrealizedProfitLossPct": 0.07147
+    },
+    {
+      "ticker": "NVS",
+      "quantity": 3.165489879,
+      "marketValue": 471.119859,
+      "currentPrice": 148.83,
+      "averageEntryPrice": 148.71,
+      "unrealizedProfitLoss": 0.379859,
+      "unrealizedProfitLossPct": 0.00081
+    },
+    {
+      "ticker": "OKTA",
+      "quantity": 2.304160548,
+      "marketValue": 516.915377,
+      "currentPrice": 224.34,
+      "averageEntryPrice": 204.3,
+      "unrealizedProfitLoss": 46.175377,
+      "unrealizedProfitLossPct": 0.09809
+    },
+    {
+      "ticker": "PBT",
+      "quantity": 18.022205206,
+      "marketValue": 492.366646,
+      "currentPrice": 27.32,
+      "averageEntryPrice": 26.12,
+      "unrealizedProfitLoss": 21.626646,
+      "unrealizedProfitLossPct": 0.04594
+    },
+    {
+      "ticker": "PEP",
+      "quantity": 10.401629967,
+      "marketValue": 1449.987217,
+      "currentPrice": 139.4,
+      "averageEntryPrice": 139.88,
+      "unrealizedProfitLoss": -4.992783,
+      "unrealizedProfitLossPct": -0.00343
+    },
+    {
+      "ticker": "PG",
+      "quantity": 9.18402955,
+      "marketValue": 1599.031385,
+      "currentPrice": 174.11,
+      "averageEntryPrice": 161.138419,
+      "unrealizedProfitLoss": 119.131383,
+      "unrealizedProfitLossPct": 0.0805
+    },
+    {
+      "ticker": "PLD",
+      "quantity": 3.814037794,
+      "marketValue": 491.47691,
+      "currentPrice": 128.86,
+      "averageEntryPrice": 129.65,
+      "unrealizedProfitLoss": -3.01309,
+      "unrealizedProfitLossPct": -0.00609
+    },
+    {
+      "ticker": "PPG",
+      "quantity": 4.114743326,
+      "marketValue": 476.997094,
+      "currentPrice": 115.9239,
+      "averageEntryPrice": 121.75,
+      "unrealizedProfitLoss": -23.972906,
+      "unrealizedProfitLossPct": -0.04785
+    },
+    {
+      "ticker": "RPM",
+      "quantity": 4.676028368,
+      "marketValue": 470.314933,
+      "currentPrice": 100.58,
+      "averageEntryPrice": 105.75,
+      "unrealizedProfitLoss": -24.175067,
+      "unrealizedProfitLossPct": -0.04889
+    },
+    {
+      "ticker": "SHAK",
+      "quantity": 7.122711454,
+      "marketValue": 490.612365,
+      "currentPrice": 68.88,
+      "averageEntryPrice": 66.09,
+      "unrealizedProfitLoss": 19.872365,
+      "unrealizedProfitLossPct": 0.04222
+    },
+    {
+      "ticker": "SPCX",
+      "quantity": 3.04059466,
+      "marketValue": 468.859697,
+      "currentPrice": 154.2,
+      "averageEntryPrice": 164.589515,
+      "unrealizedProfitLoss": -31.590303,
+      "unrealizedProfitLossPct": -0.06312
+    },
+    {
+      "ticker": "T",
+      "quantity": 44.679016952,
+      "marketValue": 1052.414244,
+      "currentPrice": 23.555,
+      "averageEntryPrice": 22.053977,
+      "unrealizedProfitLoss": 67.064232,
+      "unrealizedProfitLossPct": 0.06806
+    },
+    {
+      "ticker": "TEL",
+      "quantity": 2.488191716,
+      "marketValue": 532.77161,
+      "currentPrice": 214.12,
+      "averageEntryPrice": 201.13,
+      "unrealizedProfitLoss": 32.32161,
+      "unrealizedProfitLossPct": 0.06459
+    },
+    {
+      "ticker": "TSLA",
+      "quantity": 1.138166349,
+      "marketValue": 447.629443,
+      "currentPrice": 393.29,
+      "averageEntryPrice": 361.072,
+      "unrealizedProfitLoss": 36.669443,
+      "unrealizedProfitLossPct": 0.08923
+    },
+    {
+      "ticker": "TSM",
+      "quantity": 0.000086355,
+      "marketValue": 0.030726,
+      "currentPrice": 355.8115,
+      "averageEntryPrice": 405.5,
+      "unrealizedProfitLoss": -0.004291,
+      "unrealizedProfitLossPct": -0.12254
+    },
+    {
+      "ticker": "TTWO",
+      "quantity": 2.367193,
+      "marketValue": 498.294127,
+      "currentPrice": 210.5,
+      "averageEntryPrice": 198.86,
+      "unrealizedProfitLoss": 27.554127,
+      "unrealizedProfitLossPct": 0.05853
+    },
+    {
+      "ticker": "TXCP",
+      "quantity": 4.762108668,
+      "marketValue": 395.921715,
+      "currentPrice": 83.14,
+      "averageEntryPrice": 105.09,
+      "unrealizedProfitLoss": -104.528285,
+      "unrealizedProfitLossPct": -0.20887
+    },
+    {
+      "ticker": "TXRH",
+      "quantity": 2.632977324,
+      "marketValue": 480.992298,
+      "currentPrice": 182.68,
+      "averageEntryPrice": 190.07,
+      "unrealizedProfitLoss": -19.457702,
+      "unrealizedProfitLossPct": -0.03888
+    },
+    {
+      "ticker": "UBER",
+      "quantity": 20.430264233,
+      "marketValue": 1221.525498,
+      "currentPrice": 59.79,
+      "averageEntryPrice": 73.42,
+      "unrealizedProfitLoss": -278.464502,
+      "unrealizedProfitLossPct": -0.18564
+    },
+    {
+      "ticker": "VLTO",
+      "quantity": 5.464867227,
+      "marketValue": 630.940234,
+      "currentPrice": 115.4539,
+      "averageEntryPrice": 91.575875,
+      "unrealizedProfitLoss": 130.490236,
+      "unrealizedProfitLossPct": 0.26075
+    },
+    {
+      "ticker": "VOYG",
+      "quantity": 29.606771606,
+      "marketValue": 668.816971,
+      "currentPrice": 22.59,
+      "averageEntryPrice": 33.67,
+      "unrealizedProfitLoss": -328.043029,
+      "unrealizedProfitLossPct": -0.32908
+    },
+    {
+      "ticker": "VRSK",
+      "quantity": 2.694938072,
+      "marketValue": 557.852181,
+      "currentPrice": 207,
+      "averageEntryPrice": 185.7,
+      "unrealizedProfitLoss": 57.402181,
+      "unrealizedProfitLossPct": 0.1147
+    },
+    {
+      "ticker": "WFC",
+      "quantity": 35.15158826,
+      "marketValue": 2771.2774,
+      "currentPrice": 78.8379,
+      "averageEntryPrice": 76.731871,
+      "unrealizedProfitLoss": 74.030264,
+      "unrealizedProfitLossPct": 0.02745
+    },
+    {
+      "ticker": "WMB",
+      "quantity": 1.119149646,
+      "marketValue": 80.697404,
+      "currentPrice": 72.106,
+      "averageEntryPrice": 71.876,
+      "unrealizedProfitLoss": 0.257404,
+      "unrealizedProfitLossPct": 0.0032
+    },
+    {
+      "ticker": "ZTS",
+      "quantity": 0.024423753,
+      "marketValue": 1.966112,
+      "currentPrice": 80.5,
+      "averageEntryPrice": 73.380264,
+      "unrealizedProfitLoss": 0.173891,
+      "unrealizedProfitLossPct": 0.09703
+    }
+  ]
+}
