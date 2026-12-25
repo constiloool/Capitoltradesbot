@@ -1,0 +1,271 @@
+[
+  {
+    "id": "4463",
+    "date": "2026-12-24",
+    "politician": "Dwight Evans",
+    "ticker": "NVDA",
+    "assetName": "NVIDIA Corporation - Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4462",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZTS",
+    "assetName": "Zoetis Inc. Class A Common StockS01/09/202501/31/2025$1,001 - $15,000 (ZTS) [ST] SPZoetis Inc. Class A Common Stock",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4461",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZTS",
+    "assetName": "Zoetis Inc. Class A Common Stock",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4460",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZTS",
+    "assetName": "Zoetis Inc. Class A Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4459",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZTS",
+    "assetName": "Zoetis Inc. Class A Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4458",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZTS",
+    "assetName": "Zoetis Inc. Class A Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4457",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZTS",
+    "assetName": "Zoetis Inc. Class A Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4456",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZTS",
+    "assetName": "Zoetis Inc. Class A Common Stock",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4455",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZBRA",
+    "assetName": "Zebra Technologies Corporation - Class A Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4454",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "ZBRA",
+    "assetName": "Zebra Technologies Corporation -S09/04/202609/30/2026$1,001 - $15,000 Class A Common Stock (ZBRA) [ST] SPZebra Technologies Corporation - Class A Common Stock",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4453",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "YUM",
+    "assetName": "Yum! Brands, Inc.",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4452",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "YUM",
+    "assetName": "Yum! Brands, Inc.",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4451",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "YUM",
+    "assetName": "Yum! Brands, Inc.",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4450",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "YUM",
+    "assetName": "Yum! Brands, Inc.",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4449",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "YUM",
+    "assetName": "Yum! Brands, Inc.",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4448",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "YUM",
+    "assetName": "Yum! Brands, Inc.",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4447",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "YUM",
+    "assetName": "Yum! Brands, Inc.",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4446",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "YUM",
+    "assetName": "Yum! Brands, Inc.",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4445",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "XEL",
+    "assetName": "Xcel Energy Inc. - Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because reduced order value is below MIN_ORDER_VALUE_USD",
+    "status": "Skipped"
+  },
+  {
+    "id": "4444",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "XEL",
+    "assetName": "Xcel Energy Inc. - Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4443",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "WING",
+    "assetName": "Wingstop Inc. - Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4442",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "WSC",
+    "assetName": "WillScot Holdings Corporation - Class A Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4441",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "WSC",
+    "assetName": "WillScot Holdings Corporation - Class A Common Stock",
+    "owner": "SP",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  },
+  {
+    "id": "4440",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "WSC",
+    "assetName": "WillScot Holdings Corporation - Class A Common Stock",
+    "owner": "SP",
+    "action": "purchase",
+    "reason": "Skipped because trade is older than 31 days",
+    "status": "Skipped"
+  },
+  {
+    "id": "4439",
+    "date": "2026-12-23",
+    "politician": "Lucia Kay Ms McBath",
+    "ticker": "WSC",
+    "assetName": "WillScot Holdings Corporation - Class A Common Stock",
+    "action": "sale",
+    "reason": "Transaction action is not BUY/PURCHASE",
+    "status": "Skipped"
+  }
+]
